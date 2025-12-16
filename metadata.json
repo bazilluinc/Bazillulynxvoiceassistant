@@ -1,0 +1,8 @@
+{
+  "name": "Bazillu Lynx Voice Assistant",
+  "description": "A real-time, low-latency voice assistant powered by Gemini Multimodal Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
